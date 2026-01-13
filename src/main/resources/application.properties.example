@@ -1,0 +1,26 @@
+# Example configuration (do not commit real secrets)
+
+# Server
+server.port=8080
+
+# Example PostgreSQL configuration (uncomment and fill to use Postgres)
+#spring.datasource.url=jdbc:postgresql://localhost:5432/curso
+#spring.datasource.driverClassName=org.postgresql.Driver
+#spring.datasource.username=<DB_USER>
+#spring.datasource.password=<DB_PASSWORD>
+
+# Hibernate
+#spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+#spring.jpa.hibernate.ddl-auto=update
+
+# Actuator
+management.endpoints.web.exposure.include=health,info
+
+# Logging
+logging.level.org.springframework=INFO
+logging.level.com.example=DEBUG
+
+# Notes
+# - Use environment variables to inject secrets in CI/CD or production.
+# - Example env var overrides:
+#   SPRING_DATASOURCE_URL, SPRING_DATASOURCE_USERNAME, SPRING_DATASOURCE_PASSWORD
